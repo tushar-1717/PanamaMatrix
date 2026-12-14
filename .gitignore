@@ -18,3 +18,26 @@ Thumbs.db
 
 # ZIP files
 *.zip
+
+
+# Java / Maven
+target/
+backend/target/
+*.class
+
+# Node.js dependencies
+node_modules/
+**/node_modules/
+
+# Frontend build files
+frontend/dist/
+
+# Environment and log files
+.env
+.env.*
+*.log
+
+# IDE files
+.idea/
+# Native compiled binaries
+*.dll
