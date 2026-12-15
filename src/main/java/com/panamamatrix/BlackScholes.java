@@ -70,62 +70,56 @@ public class BlackScholes {
   }
 
   public static double callGamma(
-        double S,
-        double K,
-        double T,
-        double r,
-        double sigma) {
+      double S,
+      double K,
+      double T,
+      double r,
+      double sigma) {
 
-    double d1 = (
-            Math.log(S / K)
-            + (r + 0.5 * sigma * sigma) * T
-    ) / (sigma * Math.sqrt(T));
+    double d1 = (Math.log(S / K)
+        + (r + 0.5 * sigma * sigma) * T) / (sigma * Math.sqrt(T));
 
     double density = Math.exp(-0.5 * d1 * d1)
-            / Math.sqrt(2.0 * Math.PI);
+        / Math.sqrt(2.0 * Math.PI);
 
     return density / (S * sigma * Math.sqrt(T));
-}
+  }
 
-public static double callTheta(
-        double S,
-        double K,
-        double T,
-        double r,
-        double sigma) {
+  public static double callTheta(
+      double S,
+      double K,
+      double T,
+      double r,
+      double sigma) {
 
-    double d1 = (
-            Math.log(S / K)
-            + (r + 0.5 * sigma * sigma) * T
-    ) / (sigma * Math.sqrt(T));
+    double d1 = (Math.log(S / K)
+        + (r + 0.5 * sigma * sigma) * T) / (sigma * Math.sqrt(T));
 
     double d2 = d1 - sigma * Math.sqrt(T);
 
     double density = Math.exp(-0.5 * d1 * d1)
-            / Math.sqrt(2.0 * Math.PI);
+        / Math.sqrt(2.0 * Math.PI);
 
     double theta = -(S * density * sigma)
-            / (2.0 * Math.sqrt(T))
-            - r * K * Math.exp(-r * T) * normalCDF(d2);
+        / (2.0 * Math.sqrt(T))
+        - r * K * Math.exp(-r * T) * normalCDF(d2);
 
     return theta / 365.0;
-}
+  }
 
-public static double callVega(
-        double S,
-        double K,
-        double T,
-        double r,
-        double sigma) {
+  public static double callVega(
+      double S,
+      double K,
+      double T,
+      double r,
+      double sigma) {
 
-    double d1 = (
-            Math.log(S / K)
-            + (r + 0.5 * sigma * sigma) * T
-    ) / (sigma * Math.sqrt(T));
+    double d1 = (Math.log(S / K)
+        + (r + 0.5 * sigma * sigma) * T) / (sigma * Math.sqrt(T));
 
     double density = Math.exp(-0.5 * d1 * d1)
-            / Math.sqrt(2.0 * Math.PI);
+        / Math.sqrt(2.0 * Math.PI);
 
     return S * density * Math.sqrt(T) / 100.0;
-}
+  }
 }

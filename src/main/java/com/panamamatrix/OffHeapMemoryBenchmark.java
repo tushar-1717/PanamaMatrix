@@ -14,7 +14,7 @@ public class OffHeapMemoryBenchmark {
         System.out.println("PANAMAMATRIX OFF-HEAP MEMORY TEST");
         System.out.println("--------------------------------");
         System.out.println("Requested Memory: " + sizeInMB + " MB");
-
+    
         try (Arena arena = Arena.ofConfined()) {
 
             MemorySegment memory = arena.allocate(sizeInBytes);
