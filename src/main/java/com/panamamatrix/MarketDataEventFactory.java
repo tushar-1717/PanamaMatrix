@@ -1,4 +1,3 @@
-
 package com.panamamatrix;
 
 import com.lmax.disruptor.EventFactory;
