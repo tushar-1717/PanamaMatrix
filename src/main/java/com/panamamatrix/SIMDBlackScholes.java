@@ -202,7 +202,3 @@ public class SIMDBlackScholes {
     }
   }
 }
-
-
-
-

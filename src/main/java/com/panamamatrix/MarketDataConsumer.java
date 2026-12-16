@@ -1,6 +1,7 @@
 
 package com.panamamatrix;
 
+
 import com.lmax.disruptor.EventHandler;
 
 public class MarketDataConsumer implements EventHandler<MarketDataEvent> {
