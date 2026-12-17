@@ -36,5 +36,3 @@ public class MonteCarloSimulation {
         return Math.exp(-rate * time) * averagePayoff;
     }
 }
-
-

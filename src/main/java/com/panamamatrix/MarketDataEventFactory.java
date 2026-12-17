@@ -9,4 +9,3 @@ public class MarketDataEventFactory implements EventFactory<MarketDataEvent> {
         return new MarketDataEvent();
     }
 }
-
