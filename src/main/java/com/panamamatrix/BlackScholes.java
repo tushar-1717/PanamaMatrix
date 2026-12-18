@@ -1,8 +1,7 @@
-
 package com.panamamatrix;
 
 public class BlackScholes {
-
+    
   // Calculate the cumulative normal distribution
   public static double normalCDF(double x) {
     double t = 1.0 / (1.0 + 0.2316419 * Math.abs(x));

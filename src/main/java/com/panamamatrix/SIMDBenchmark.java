@@ -1,4 +1,3 @@
-
 package com.panamamatrix;
 
 import jdk.incubator.vector.FloatVector;

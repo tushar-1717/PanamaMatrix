@@ -53,7 +53,7 @@ public class PanamaMatrixEngine {
           time,
           riskFreeRate,
           volatility);
-
+          
       double theta = BlackScholes.callTheta(
           stockPrice,
           strikePrice,

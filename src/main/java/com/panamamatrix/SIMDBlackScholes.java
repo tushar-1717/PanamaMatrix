@@ -194,7 +194,7 @@ public class SIMDBlackScholes {
           volatility);
 
       double difference = Math.abs(expected - result[i]);
-
+      
       System.out.printf(
           "Option %d Difference: %.12f%n",
           i + 1,
