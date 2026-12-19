@@ -6,7 +6,6 @@ import java.lang.foreign.MemorySegment;
 public class OffHeapMemoryBenchmark {
 
     public static void main(String[] args) {
-
     
         long sizeInMB = 256;
         long sizeInBytes = sizeInMB * 1024 * 1024;

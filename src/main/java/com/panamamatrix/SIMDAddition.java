@@ -38,7 +38,7 @@ public class SIMDAddition {
         }
 
         System.out.println("PANAMAMATRIX SIMD ENGINE");
-        System.out.println("------------------------");
+        System.out.println("------------------------")
 
         for (int j = 0; j < result.length; j++) {
             System.out.println(

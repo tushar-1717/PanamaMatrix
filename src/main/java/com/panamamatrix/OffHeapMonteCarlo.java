@@ -14,7 +14,7 @@ public class OffHeapMonteCarlo {
             double rate,
             double volatility,
             int simulations) {
-
+                
         Random random = new Random(12345L);
 
         try (Arena arena = Arena.ofConfined()) {

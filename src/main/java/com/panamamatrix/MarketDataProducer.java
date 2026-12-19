@@ -11,7 +11,7 @@ public class MarketDataProducer {
 
     public static void main(String[] args) {
 
-        int bufferSize = 1024;
+        int bufferSize = 1024
 
         Disruptor<MarketDataEvent> disruptor =
                 new Disruptor<>(
