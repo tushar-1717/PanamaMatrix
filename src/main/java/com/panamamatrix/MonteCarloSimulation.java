@@ -18,6 +18,7 @@ public class MonteCarloSimulation {
 
         for (int i = 0; i < simulations; i++) {
 
+            
             double z = random.nextGaussian();
 
             double futureStock = stock * Math.exp(

@@ -8,6 +8,6 @@ public class HelloController {
 
     @GetMapping("/api/hello")
     public String sayHello() {
-        return "Welcome to PanamaMatrix Pricing Engine!";
+        return "Welcome PanamaMatrix Pricing Engine!";
     }
 }

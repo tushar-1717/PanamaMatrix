@@ -86,6 +86,7 @@ public class PanamaMatrixEngine {
       System.out.printf("Call Option Theta: %.6f%n", theta);
       System.out.printf("Call Option Vega: %.6f%n", vega);
 
+
       System.out.println("Memory Used: "
           + memory.byteSize() + " bytes");
 

@@ -71,6 +71,7 @@ public class SIMDBenchmark {
             }
         }
 
+
         double scalarAverage =
                 scalarTotal / MEASURED_RUNS / 1_000_000.0;
 

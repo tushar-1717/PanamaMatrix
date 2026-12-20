@@ -17,6 +17,7 @@ public class OffHeapMonteCarlo {
                 
         Random random = new Random(12345L);
 
+
         try (Arena arena = Arena.ofConfined()) {
 
             MemorySegment memory =

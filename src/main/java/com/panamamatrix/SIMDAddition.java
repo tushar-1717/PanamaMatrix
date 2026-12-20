@@ -32,13 +32,14 @@ public class SIMDAddition {
             sum.intoArray(result, i);
         }
 
+
         // Process remaining values
         for (; i < arrayA.length; i++) {
             result[i] = arrayA[i] + arrayB[i];
         }
 
         System.out.println("PANAMAMATRIX SIMD ENGINE");
-        System.out.println("------------------------")
+        System.out.println("------------------------");
 
         for (int j = 0; j < result.length; j++) {
             System.out.println(
