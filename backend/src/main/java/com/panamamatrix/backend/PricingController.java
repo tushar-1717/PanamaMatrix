@@ -28,6 +28,7 @@ public class PricingController {
         double theta = BlackScholes.callTheta(
                 stock, strike, time, rate, volatility);
 
+        
         double vega = BlackScholes.callVega(
                 stock, strike, time, rate, volatility);
 

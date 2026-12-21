@@ -8,7 +8,6 @@ public class PricingResponse {
     private double theta;
     private double vega;
 
-
     public PricingResponse(
             double callPrice,
             double delta,

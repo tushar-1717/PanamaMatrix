@@ -143,8 +143,6 @@ public class SIMDBlackScholes {
   }
 
 
-
-
   
   public static void main(String[] args) {
 

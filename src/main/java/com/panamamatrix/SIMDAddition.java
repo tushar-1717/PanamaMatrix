@@ -33,6 +33,8 @@ public class SIMDAddition {
         }
 
 
+
+        
         // Process remaining values
         for (; i < arrayA.length; i++) {
             result[i] = arrayA[i] + arrayB[i];

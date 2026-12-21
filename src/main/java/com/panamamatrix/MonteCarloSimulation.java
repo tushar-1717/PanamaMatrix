@@ -26,6 +26,8 @@ public class MonteCarloSimulation {
                     + volatility * Math.sqrt(time) * z
             );
 
+
+            
             double payoff = Math.max(futureStock - strike, 0.0);
 
             totalPayoff += payoff;

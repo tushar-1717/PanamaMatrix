@@ -42,6 +42,7 @@ public class PanamaMatrixCLI {
           System.out.println("----------------------------------");
 
           
+          
           double monteCarloPrice = MonteCarloSimulation.calculateCallPrice(
               1000.0,
               1050.0,
