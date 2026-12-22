@@ -14,8 +14,7 @@ public class PricingResponse {
             double gamma,
             double theta,
             double vega) {
-
-                
+     
         this.callPrice = callPrice;
         this.delta = delta;
         this.gamma = gamma;

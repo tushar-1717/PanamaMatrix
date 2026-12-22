@@ -13,6 +13,7 @@ public class BlackScholes {
                         t * (1.781478 + t * (-1.821256 +
                                 t * 1.330274))));
 
+                                
         if (x >= 0) {
             return 1.0 - probability;
         } else {
