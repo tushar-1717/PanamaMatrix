@@ -142,8 +142,6 @@ public class SIMDBlackScholes {
     }
   }
 
-
-  
   public static void main(String[] args) {
 
     double time = 30.0 / 365.0;

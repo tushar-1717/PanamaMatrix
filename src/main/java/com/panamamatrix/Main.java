@@ -25,8 +25,6 @@ public class Main {
         System.out.println("======================================");
     }
 
-    
-    
     private static void benchmark(String name, int type) {
 
         System.out.println("\n" + name);

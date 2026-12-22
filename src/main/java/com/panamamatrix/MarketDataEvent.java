@@ -19,6 +19,3 @@ public class MarketDataEvent {
         return price;
     }
 }
-
-
-

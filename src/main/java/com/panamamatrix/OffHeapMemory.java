@@ -19,8 +19,6 @@ public class OffHeapMemory {
             memory.set(ValueLayout.JAVA_DOUBLE, 8, 1050.0);
             memory.set(ValueLayout.JAVA_DOUBLE, 16, 0.20);
 
-            
-            
             // Read financial data
             double stockPrice =
                     memory.get(ValueLayout.JAVA_DOUBLE, 0);

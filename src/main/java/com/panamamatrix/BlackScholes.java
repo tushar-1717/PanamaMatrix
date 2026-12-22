@@ -8,7 +8,6 @@ public class BlackScholes {
 
         double d = 0.3989423 * Math.exp(-x * x / 2.0);
 
-
         double probability = d * t *
                 (0.3193815 + t * (-0.3565638 +
                         t * (1.781478 + t * (-1.821256 +

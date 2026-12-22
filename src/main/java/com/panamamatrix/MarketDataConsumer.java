@@ -20,5 +20,3 @@ public class MarketDataConsumer implements EventHandler<MarketDataEvent> {
         );
     }
 }
-
-

@@ -85,9 +85,7 @@ public class DisruptorBenchmark {
                                         "Run %d: %.3f ms | %.0f events/sec%n",
                                         i, time, throughput);
                 }
-
-                
-                
+      
                 double averageTime = totalTime / MEASURED_RUNS;
 
                 double averageThroughput = TOTAL_EVENTS / (averageTime / 1000.0);
