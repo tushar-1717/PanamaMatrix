@@ -30,11 +30,11 @@ public class PricingResponse {
         return delta;
     }
 
-    public double getGamma() {
+    public double getgamma() {
         return gamma;
     }
 
-    public double getTheta() {
+    public double gettheta() {
         return theta;
     }
 
@@ -42,4 +42,3 @@ public class PricingResponse {
         return vega;
     }
 }
-

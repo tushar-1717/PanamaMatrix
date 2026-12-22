@@ -32,5 +32,3 @@ public class OffHeapMemoryBenchmark {
         System.out.println("Memory Arena: Closed");
     }
 }
-
-

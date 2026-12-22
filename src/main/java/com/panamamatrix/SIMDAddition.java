@@ -51,16 +51,3 @@ public class SIMDAddition {
         }
     }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-

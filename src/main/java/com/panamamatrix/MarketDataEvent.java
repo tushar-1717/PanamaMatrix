@@ -1,4 +1,3 @@
-
 package com.panamamatrix;
 
 public class MarketDataEvent {
@@ -19,4 +18,46 @@ public class MarketDataEvent {
         return price;
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
