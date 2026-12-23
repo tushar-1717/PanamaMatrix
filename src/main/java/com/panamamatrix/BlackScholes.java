@@ -36,6 +36,8 @@ public class BlackScholes {
                 - K * Math.exp(-r * T) * normalCDF(d2);
     }
 
+
+
     public static void main(String[] args) {
 
         double stockPrice = 1000.0;

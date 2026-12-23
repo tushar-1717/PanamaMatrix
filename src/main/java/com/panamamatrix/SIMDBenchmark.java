@@ -26,6 +26,7 @@ public class SIMDBenchmark {
             arrayB[i] = i * 2.5f;
         }
 
+
         // Warm-up
         for (int i = 0; i < WARMUP_RUNS; i++) {
             scalarAddition(arrayA, arrayB, scalarResult);
@@ -141,3 +142,6 @@ public class SIMDBenchmark {
         }
     }
 }
+
+
+

@@ -16,6 +16,7 @@ public class NativeCInterop {
 
         Linker linker = Linker.nativeLinker();
 
+
         try (Arena arena = Arena.ofConfined()) {
 
             // Load native C library
@@ -89,3 +90,4 @@ public class NativeCInterop {
         }
     }
 }
+

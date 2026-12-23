@@ -12,6 +12,7 @@ public class MonteCarloSimulation {
             double volatility,
             int simulations) {
 
+                
         Random random = new Random(12345L);
 
         double totalPayoff = 0.0;

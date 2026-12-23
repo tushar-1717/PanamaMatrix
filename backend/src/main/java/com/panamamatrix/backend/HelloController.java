@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class HelloController {
 
     @GetMapping("/api/hello")
-    public String sayHello() {
+    public String satHello() {
         return "Welcome PanamaMatrix Pricing Engine!";
     }
 }
